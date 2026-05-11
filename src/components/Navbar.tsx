@@ -35,8 +35,8 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
-          ? "py-4 glass-strong shadow-2xl"
-          : "py-6 bg-transparent"
+        ? "py-4 glass-strong shadow-2xl"
+        : "py-6 bg-transparent"
         }`}
     >
       <div className="container mx-auto relative flex items-center justify-between h-20">
@@ -69,7 +69,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-10 z-20">
           <div className="flex items-center gap-6 pr-6 border-r border-white/10">
             {[
-              { icon: <GithubIcon />, href: "https://github.com/vuhung2016" },
+              { icon: <GithubIcon />, href: "https://github.com/vuhung2018" },
               { icon: <LinkedinIcon />, href: "https://www.linkedin.com/in/vuhung2016" },
               { icon: <Mail size={20} />, href: "mailto:duongvuhung142@gmail.com" }
             ].map((social, i) => (
