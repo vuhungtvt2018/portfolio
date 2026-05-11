@@ -69,7 +69,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-10 z-20">
           <div className="flex items-center gap-6 pr-6 border-r border-white/10">
             {[
-              { icon: <GithubIcon />, href: "https://github.com/vuhung2018" },
+              { icon: <GithubIcon />, href: "https://github.com/vuhungtvt2018" },
               { icon: <LinkedinIcon />, href: "https://www.linkedin.com/in/vuhung2016" },
               { icon: <Mail size={20} />, href: "mailto:duongvuhung142@gmail.com" }
             ].map((social, i) => (
